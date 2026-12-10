@@ -420,6 +420,7 @@ public class MainActivity extends AppCompatActivity {
 
 #  STRINGS RESOURCE FILE (strings.xml)
 --------------------------------------------------------------------------------
+```
 <resources>
     <string name="app_name">Workshop 01 - Addition</string>
     <string name="workshop_badge">SLOT 4V1-1 • WORKSHOP 01</string>
@@ -436,5 +437,6 @@ public class MainActivity extends AppCompatActivity {
     <string name="desc_copy_result">Copy summation result to clipboard</string>
 </resources>
 
-
+```
 # OUTPUT SCREENSHOT
+<img width="1050" height="523" alt="screenshot" src="https://github.com/user-attachments/assets/fc14db8d-7bf1-4d97-b3f6-4877957f3619" />
