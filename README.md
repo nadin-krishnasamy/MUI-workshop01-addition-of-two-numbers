@@ -422,8 +422,8 @@ public class MainActivity extends AppCompatActivity {
 <resources>
     <string name="app_name">Workshop 01 - Addition</string>
     <string name="workshop_badge">SLOT 4V1-1 • WORKSHOP 01</string>
-    <string name="student_name_display">Name: Abinesh A</string>
-    <string name="student_reg_dept_display">Reg No: 212225240002 • Dept: AIML</string>
+    <string name="student_name_display">Name: NADIN KRISHNASAMY B</string>
+    <string name="student_reg_dept_display">Reg No: 212225240095 • Dept: AIML</string>
     <string name="title_summation_calculator">Addition of Two Numbers</string>
     <string name="subtitle_enter_numbers">Enter two numeric values to compute their sum</string>
     <string name="hint_first_number">First Number</string>
